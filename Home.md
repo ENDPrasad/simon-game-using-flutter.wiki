@@ -2,7 +2,7 @@ Welcome to the simon-game-using-flutter wiki!
 
 # Firstly I will show you the final outcome of my project.
 ![Simon game screen shot horizontal view](https://photos.app.goo.gl/j5Pf9nQgfkD6bgLZA)
-![Simon game screen shot vertical view](https://photos.app.goo.gl/SeGBcKg9jyVkwhqu5)
+![Simon game screen shot vertical view](https://drive.google.com/file/d/1HycC63yv9Qgf0CtSisRbWH1ou_DcRU6j/view)
 
 ## About the game
 It is a memory game. It tests our memorizing skills.
