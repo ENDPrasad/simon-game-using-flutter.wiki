@@ -1,0 +1,12 @@
+Welcome to the simon-game-using-flutter wiki!
+
+# Firstly I will show you the final outcome of my project.
+![Simon game screen shot horizontal view](https://photos.app.goo.gl/j5Pf9nQgfkD6bgLZA)
+![Simon game screen shot vertical view](https://photos.app.goo.gl/SeGBcKg9jyVkwhqu5)
+
+## About the game
+It is a memory game. It tests our memorizing skills.
+
+## How to play
+First you need to click on start button then it will make a sound and gives some glow to the particular tile. You need to click that tile. 
+Once you clicked the correct tile it will again makes a sound and gives some glow to the particular tile. You need to click the previous tile/s + present tile and so on.
